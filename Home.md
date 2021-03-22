@@ -15,7 +15,8 @@ Składać się będzie z następujących elementów:
  * Oceny końcowe z przedmiotów + liczenie średniej - lista wszystkich przedmiotów i ocen końcowych (tworzone automatycznie na podstawie spisu przedmiotów), gdy wszystkie oceny będą uzupełnione pojawi się możliwość wyliczenia średniej;
  * Spis prac domowych, projektów, sprawdzianów (spis zadań) - chronologiczna lista układana według daty (lub też godziny) wykonania;
  * Powiadomienia o zbliżających się terminach - jest to dodatkowa opcja przy dodawaniu nowej rzeczy do spisu zdań, czyli możliwość ustawienia przypomnienia, które np. pojawi się godzinę przed rozpoczęciem egzaminu z danego przedmiotu;
- Opcjonalnie:
-  * Stoper do nauki - możliwość liczenia czasu, który przekazujemy na naukę, na podstawie tego powstają statystyki np. ile czasu spędziliśmy nad nauką w 
- obecnym miesiącu;
-  * Frekwencja - możliwość zaznaczenia obecności/nieobecności na danych zajęciach w danym dniu.
+
+Opcjonalnie:
+ * Stoper do nauki - możliwość liczenia czasu, który przekazujemy na naukę, na podstawie tego powstają statystyki np. ile czasu spędziliśmy nad nauką w 
+obecnym miesiącu;
+ * Frekwencja - możliwość zaznaczenia obecności/nieobecności na danych zajęciach w danym dniu.
