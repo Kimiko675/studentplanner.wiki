@@ -9,6 +9,7 @@
 5. Dodatkowe narzędzie: Firebase
 
 6. Funkcjonalność: Aplikacja studencka, której zadaniem jest gromadzenie wszystkich najważniejszych informacji o naszym przebiegu studiów.
+
 Składać się będzie z następujących elementów:
  * Spis przedmiotów - możliwość wejścia w konkretny przedmiot, gdzie będą widniały informacje: kiedy odbywają się zajęcia, osoba prowadząca, punkty ECTS, oceny cząstkowe, ocena z ćwiczeń itd;
  * Plan zajęć - w formie wypunktowanej listy na dany dzień, kolejny dzień na następnej stronie (?);
